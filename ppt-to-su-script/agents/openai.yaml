@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT To Su Script"
+  short_description: "Turn slides into Su-style Chinese presentation scripts"
+  default_prompt: "Use $ppt-to-su-script to turn these slides into a natural Chinese presentation script."
